@@ -51,9 +51,9 @@ So the total number of operations required is 1.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 88.53%)  
-**Memory:** 41.6 MB (beats 85.50%)  
-**Submitted:** 2026-11-30T17:42:57.884Z  
+**Runtime:** 0 ms  
+**Memory:** 40.8 MB  
+**Submitted:** 2026-11-30T17:43:05.304Z  
 
 ```java
 class Solution {
