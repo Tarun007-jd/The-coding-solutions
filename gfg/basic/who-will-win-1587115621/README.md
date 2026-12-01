@@ -25,7 +25,7 @@ Explanation: 3 is not present in the array.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T04:27:33.996Z  
+**Submitted:** 2026-12-01T04:28:53.019Z  
 
 ```java
 class Solution {
@@ -33,7 +33,7 @@ class Solution {
         int low=0;
         int high=arr.length-1;
         while(low<=high){
-            int mid=low+(high-low)/2;
+            int mid=(low+high)/2;
             if(arr[mid]==k){
                 return mid;
             }
