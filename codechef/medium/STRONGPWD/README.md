@@ -65,20 +65,48 @@ xxxxyyzzzz
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:30:11.101Z  
+**Submitted:** 2026-12-02T15:31:13.559Z  
 
 ```java
+
 import java.util.*;
 import java.lang.*;
 import java.io.*;
 
-class Codechef
-{
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		// your code goes here
+class Codechef {
+    public static void main(String[] args) throws java.lang.Exception {
+        Scanner sc = new Scanner(System.in);
 
-	}
+        int T = sc.nextInt();
+
+        while (T-- > 0) {
+            int N = sc.nextInt();
+            String S = sc.next();
+
+            int count = 0;
+            int i = 0;
+
+            while (i < N) {
+                int j = i;
+
+                // Find consecutive repeating characters
+                while (j < N && S.charAt(i) == S.charAt(j)) {
+                    j++;
+                }
+
+                int len = j - i;
+
+                // Minimum replacements for this group
+                count += len / 3;
+
+                i = j;
+            }
+
+            System.out.println(count);
+        }
+
+        sc.close();
+    }
 }
 
 ```
