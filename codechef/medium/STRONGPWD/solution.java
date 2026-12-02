@@ -14,14 +14,22 @@ class Codechef {
             String S = sc.next();
 
             int count = 0;
+            int i = 0;
 
-            for (int i = 2; i < N; i++) {
-                if (S.charAt(i) == S.charAt(i - 1) &&
-                    S.charAt(i) == S.charAt(i - 2)) {
+            while (i < N) {
+                int j = i;
 
-                    count++;
-                    i++;
+                // Find consecutive repeating characters
+                while (j < N && S.charAt(i) == S.charAt(j)) {
+                    j++;
                 }
+
+                int len = j - i;
+
+                // Minimum replacements for this group
+                count += len / 3;
+
+                i = j;
             }
 
             System.out.println(count);
