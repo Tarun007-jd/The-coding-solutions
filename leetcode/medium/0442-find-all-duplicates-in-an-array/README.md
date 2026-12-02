@@ -48,19 +48,21 @@ Output: []
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.7 MB  
-**Submitted:** 2026-12-02T04:23:55.239Z  
+**Runtime:** 24 ms (beats 25.96%)  
+**Memory:** 71.9 MB (beats 14.82%)  
+**Submitted:** 2026-12-02T04:25:07.821Z  
 
 ```java
 class Solution {
     public List<Integer> findDuplicates(int[] arr) {
-        ArrayList<Integer> al=new ArrayList<Integer>();
-        for(int i=0;i<arr.length;i++){
-            for(int j=i+1;j<arr.length;j++){
-                if(arr[i]==arr[j]){
-                    al.add(arr[i]);
-                }
+        ArrayList<Integer> al = new ArrayList<>();
+        HashSet<Integer> set = new HashSet<>();
+        for(int i = 0; i < arr.length; i++) {
+            if(set.contains(arr[i])) {
+                al.add(arr[i]);
+            }
+            else {
+                set.add(arr[i]);
             }
         }
         return al;
