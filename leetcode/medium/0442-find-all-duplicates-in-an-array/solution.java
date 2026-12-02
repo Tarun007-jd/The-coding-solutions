@@ -1,11 +1,13 @@
 class Solution {
     public List<Integer> findDuplicates(int[] arr) {
-        ArrayList<Integer> al=new ArrayList<Integer>();
-        for(int i=0;i<arr.length;i++){
-            for(int j=i+1;j<arr.length;j++){
-                if(arr[i]==arr[j]){
-                    al.add(arr[i]);
-                }
+        ArrayList<Integer> al = new ArrayList<>();
+        HashSet<Integer> set = new HashSet<>();
+        for(int i = 0; i < arr.length; i++) {
+            if(set.contains(arr[i])) {
+                al.add(arr[i]);
+            }
+            else {
+                set.add(arr[i]);
             }
         }
         return al;
