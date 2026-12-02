@@ -1,16 +1,13 @@
 class Solution {
-    public int findDuplicate(int[] arr) {
-        int n=arr.length;
-        for(int i=0;i<n;i++){
-            boolean visited=false;
-            for(int k=0;k<n;k++){
-                if(arr[i]==arr[k]){
-                    visited=true;
-                }
+    public int findDuplicate(int[] nums) {
+        int n = nums.length;
+        int arr[] = new int[n];
+        for(int i = 0; i < n; i++) {
+            arr[nums[i]]++;
+            if(arr[nums[i]] == 2) {
+                return nums[i];
             }
-            if(visited)
-            return arr[i];
         }
-        return arr[0];
+        return -1;
     }
 }
