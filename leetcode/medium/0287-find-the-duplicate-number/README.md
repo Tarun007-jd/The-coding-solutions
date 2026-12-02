@@ -56,25 +56,22 @@ Output: 3
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-02T04:16:36.360Z  
+**Runtime:** 2 ms (beats 98.92%)  
+**Memory:** 81 MB (beats 90.02%)  
+**Submitted:** 2026-12-02T04:20:02.546Z  
 
 ```java
 class Solution {
-    public int findDuplicate(int[] arr) {
-        int n=arr.length;
-        for(int i=0;i<n;i++){
-            boolean visited=false;
-            for(int k=0;k<n;k++){
-                if(arr[i]==arr[k]){
-                    visited=true;
-                }
+    public int findDuplicate(int[] nums) {
+        int n = nums.length;
+        int arr[] = new int[n];
+        for(int i = 0; i < n; i++) {
+            arr[nums[i]]++;
+            if(arr[nums[i]] == 2) {
+                return nums[i];
             }
-            if(visited)
-            return arr[i];
         }
-        return arr[0];
+        return -1;
     }
 }
 ```
