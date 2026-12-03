@@ -1,20 +1,20 @@
 
 class Solution {
-    static void interchangeRows(int[][] mat) {
+  static void interchangeRows(int[][] mat) {
 
-        int n = mat.length;
+    int n = mat.length;
 
-        int top = 0;
-        int bottom = n - 1;
+    int top = 0;
+    int bottom = n - 1;
 
-        while (top < bottom) {
+    while (top < bottom) {
 
-            int[] temp = mat[top];
-            mat[top] = mat[bottom];
-            mat[bottom] = temp;
+      int[] temp = mat[top];
+      mat[top] = mat[bottom];
+      mat[bottom] = temp;
 
-            top++;
-            bottom--;
-        }
+      top++;
+      bottom--;
     }
+  }
 }
