@@ -8,6 +8,7 @@ class Solution {
     for (int i = 0; i < arr2.length; i++) {
       set.add(arr2[i]);
     }
-    return new ArrayList<>(set);
+    var al=new ArrayList<Integer>(set);
+    return al;
   }
 }
