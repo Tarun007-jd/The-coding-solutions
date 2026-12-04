@@ -25,7 +25,7 @@ Output: [1, 2, 3, 4, 5, 6, 7, 8, 9]
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T06:09:47.686Z  
+**Submitted:** 2026-12-04T06:13:43.516Z  
 
 ```java
 class Solution {
@@ -38,7 +38,8 @@ class Solution {
     for (int i = 0; i < arr2.length; i++) {
       set.add(arr2[i]);
     }
-    return new ArrayList<>(set);
+    var al=new ArrayList<Integer>(set);
+    return al;
   }
 }
 
