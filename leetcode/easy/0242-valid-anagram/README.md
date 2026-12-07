@@ -36,32 +36,20 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 8 ms (beats 33.42%)  
-**Memory:** 46 MB (beats 28.94%)  
-**Submitted:** 2026-12-07T06:33:03.253Z  
+**Runtime:** 4 ms (beats 89.04%)  
+**Memory:** 45.9 MB (beats 42.16%)  
+**Submitted:** 2026-12-07T06:34:23.930Z  
 
 ```java
 class Solution {
     public boolean isAnagram(String s, String t) {
-        char[] n=new char[s.length()];
-        for(int i=0;i<n.length;i++){
-            n[i]=s.charAt(i);
-        }
-        char[] m=new char[t.length()];
-        for(int i=0;i<m.length;i++){
-            m[i]=t.charAt(i);
-        }
-        if(s.length()!=t.length()){
-            return false;
-        }
-        Arrays.sort(n);
-        Arrays.sort(m);
-        for(int i=0;i<n.length;i++){
-            if(n[i]!=m[i]){
-                return false;
-            }
-        }
-    return true;
+       if(s.length()!=t.length())
+       return false;
+       char[]a=s.toCharArray();
+       char[]b=t.toCharArray();
+       Arrays.sort(a);
+       Arrays.sort(b);
+       return Arrays.equals(a,b);
     }
 }
 ```
