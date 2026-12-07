@@ -39,26 +39,38 @@ Output: false
 ## Solution
 
 **Language:** Java  
-**Runtime:** 4 ms (beats 21.21%)  
-**Memory:** 43.2 MB (beats 7.88%)  
-**Submitted:** 2026-12-07T08:13:04.609Z  
+**Runtime:** 1 ms (beats 87.70%)  
+**Memory:** 42.6 MB (beats 48.37%)  
+**Submitted:** 2026-12-07T08:20:53.108Z  
 
 ```java
 class Solution {
     public boolean checkIfPangram(String s) {
-        if(s.length()<26){
-            return false;
-        }
-        var al=new ArrayList<Character>();
+        boolean[] seen=new boolean[26];
         for(char c: s.toCharArray()){
-            al.add(c);
+            seen[c - 'a'] = true;
         }
-        for(char a='a';a<='z';a++){
-            if(!al.contains(a)){
+        for(boolean b : seen){
+            if(!b){
                 return false;
             }
         }
         return true;
+        
+        
+        // if(s.length()<26){
+        //     return false;
+        // }
+        // var al=new ArrayList<Character>();
+        // for(char c: s.toCharArray()){
+        //     al.add(c);
+        // }
+        // for(char a='a';a<='z';a++){
+        //     if(!al.contains(a)){
+        //         return false;
+        //     }
+        // }
+        // return true;
     }
 }
 ```
