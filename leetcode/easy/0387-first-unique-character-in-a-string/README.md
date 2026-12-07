@@ -42,20 +42,20 @@ The character `'l'` at index 0 is the first character that does not occur at any
 ## Solution
 
 **Language:** Java  
-**Runtime:** 37 ms (beats 11.48%)  
-**Memory:** 46.4 MB (beats 66.34%)  
-**Submitted:** 2026-12-07T04:45:52.819Z  
+**Runtime:** 44 ms (beats 5.63%)  
+**Memory:** 46.3 MB (beats 87.50%)  
+**Submitted:** 2026-12-07T04:55:24.796Z  
 
 ```java
 import java.util.*;
 class Solution {
     public int firstUniqChar(String s) {
-        HashMap<Character,Integer> map = new HashMap<>();
-        for(char ch : s.toCharArray()) {
-            map.put(ch, map.getOrDefault(ch,0)+1);
+        HashMap<Character,Integer> map=new HashMap<>();
+        for(char ch:s.toCharArray()){
+            map.put(ch,map.getOrDefault(ch,0)+1);
         }
-        for(int i=0;i<s.length();i++) {
-            if(map.get(s.charAt(i))==1) {
+        for(int i=0;i<s.length();i++){
+            if(map.get(s.charAt(i))==1){
                 return i;
             }
         }
