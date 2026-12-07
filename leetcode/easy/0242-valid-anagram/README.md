@@ -36,9 +36,9 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 10 ms (beats 32.38%)  
-**Memory:** 46 MB (beats 36.22%)  
-**Submitted:** 2026-12-07T06:31:38.751Z  
+**Runtime:** 8 ms (beats 33.42%)  
+**Memory:** 46 MB (beats 28.94%)  
+**Submitted:** 2026-12-07T06:33:03.253Z  
 
 ```java
 class Solution {
@@ -62,20 +62,6 @@ class Solution {
             }
         }
     return true;
-
-        // int sum=0;
-        // for(int i=0;i<s.length();i++){
-        //     sum+=s.charAt(i);
-        // }
-        // for(int i=0;i<t.length();i++){
-        //     sum-=t.charAt(i);
-        // }
-        // if(sum==0){
-        //     return true;
-        // }
-        // else{
-        //     return false;
-        // }
     }
 }
 ```
