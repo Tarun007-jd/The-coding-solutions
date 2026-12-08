@@ -70,8 +70,8 @@ Explanation: M = 1000, CM = 900, XC = 90 and IV = 4.
 
 **Language:** Java  
 **Runtime:** 6 ms (beats 76.10%)  
-**Memory:** 46 MB (beats 47.95%)  
-**Submitted:** 2026-12-08T06:03:31.112Z  
+**Memory:** 45.3 MB (beats 98.95%)  
+**Submitted:** 2026-12-08T06:08:35.305Z  
 
 ```java
 class Solution {
@@ -81,15 +81,14 @@ class Solution {
             int current = value(s.charAt(i));
             if(i < s.length()-1){
                 int next = value(s.charAt(i+1));
-                if(current < next) {
+                if(current < next){
                     ans -= current;
                 }
-                else 
-                {
-                    ans += current;
+                else{
+                    ans+=current;
                 }
             }
-            else {
+            else{
                 ans += current;
             }
         }
