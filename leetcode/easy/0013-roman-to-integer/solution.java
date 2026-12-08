@@ -5,15 +5,14 @@ class Solution {
             int current = value(s.charAt(i));
             if(i < s.length()-1){
                 int next = value(s.charAt(i+1));
-                if(current < next) {
+                if(current < next){
                     ans -= current;
                 }
-                else 
-                {
-                    ans += current;
+                else{
+                    ans+=current;
                 }
             }
-            else {
+            else{
                 ans += current;
             }
         }
