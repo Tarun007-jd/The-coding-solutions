@@ -37,9 +37,9 @@ Output: "bb"
 ## Solution
 
 **Language:** Java  
-**Runtime:** 20 ms (beats 37.29%)  
-**Memory:** 46.2 MB (beats 29.33%)  
-**Submitted:** 2026-12-08T05:09:40.208Z  
+**Runtime:** 19 ms (beats 41.97%)  
+**Memory:** 46.5 MB (beats 22.07%)  
+**Submitted:** 2026-12-08T05:11:53.262Z  
 
 ```java
 class Solution {
