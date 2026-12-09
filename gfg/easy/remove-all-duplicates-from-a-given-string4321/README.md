@@ -27,17 +27,17 @@ Explanation: After removing duplicate characters such as e, a, we have string as
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T04:18:44.338Z  
+**Submitted:** 2026-12-09T04:24:35.338Z  
 
 ```java
 class Solution {
     String removeDuplicates(String s) {
-        boolean[] seen = new boolean[256];
+        boolean[] seen = new boolean[60];
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < s.length(); i++) {
             char ch = s.charAt(i);
-            if (!seen[ch]) {
-                seen[ch] = true;
+            if (!seen[ch-'A']) {
+                seen[ch-'A'] = true;
                 sb.append(ch);
             }
         }
