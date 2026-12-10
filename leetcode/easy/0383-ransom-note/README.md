@@ -46,9 +46,9 @@ Output: true
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.3 MB  
-**Submitted:** 2026-12-09T09:15:34.976Z  
+**Runtime:** 2 ms (beats 89.81%)  
+**Memory:** 45.7 MB (beats 81.32%)  
+**Submitted:** 2026-12-10T10:02:45.729Z  
 
 ```java
 class Solution {
