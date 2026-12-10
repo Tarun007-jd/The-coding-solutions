@@ -45,40 +45,32 @@ Output: [[1]]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 89.28%)  
-**Memory:** 44.8 MB (beats 90.31%)  
-**Submitted:** 2026-12-04T17:20:53.637Z  
+**Runtime:** 2 ms (beats 49.53%)  
+**Memory:** 44.8 MB (beats 78.53%)  
+**Submitted:** 2026-12-10T10:01:56.070Z  
 
 ```java
 import java.util.*;
 class Solution {
     public List<List<Integer>> permute(int[] nums) {
-        List<List<Integer>> ans = new ArrayList<>();
-        List<Integer> temp = new ArrayList<>();
+        List<List<Integer>> result = new ArrayList<>();
         boolean[] used = new boolean[nums.length];
-        backtrack(nums, used, temp, ans);
-        return ans;
+        backtrack(nums, new ArrayList<>(), used, result);
+        return result;
     }
-    public void backtrack(int[] nums, boolean[] used,
-            List<Integer> temp,
-            List<List<Integer>> ans) {
-        // Base condition
-        if (temp.size() == nums.length) {
-            ans.add(new ArrayList<>(temp));
+    public void backtrack(int[] nums, List<Integer> tempList,boolean[] used,List<List<Integer>> result) {
+        if (tempList.size() == nums.length) {
+            result.add(new ArrayList<>(tempList));
             return;
         }
-        // Try every element
         for (int i = 0; i < nums.length; i++) {
             if (used[i]) {
                 continue;
             }
-            // Choose
-            temp.add(nums[i]);
+            tempList.add(nums[i]);
             used[i] = true;
-            // Explore
-            backtrack(nums, used, temp, ans);
-            // Undo (Backtrack)
-            temp.remove(temp.size() - 1);
+            backtrack(nums, tempList, used, result);
+            tempList.remove(tempList.size() - 1);
             used[i] = false;
         }
     }
