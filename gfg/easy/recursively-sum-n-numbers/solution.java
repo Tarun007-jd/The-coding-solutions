@@ -1,10 +1,8 @@
 class Solution {
     public int recursiveSum(int n) {
-        // code here
-        int sum=0;
-        for(int i=1;i<=n;i++){
-            sum=sum+i;
+        if(n<=0){
+            return 0;
         }
-        return sum;
+        return n+recursiveSum(n-1);
     }
 }
