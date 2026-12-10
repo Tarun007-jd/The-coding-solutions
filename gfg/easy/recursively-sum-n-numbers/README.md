@@ -28,17 +28,15 @@ Explanation: Sum from 1 to 4 is 1 + 2 + 3 + 4 = 10.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T08:26:10.120Z  
+**Submitted:** 2026-12-10T09:49:21.954Z  
 
 ```java
 class Solution {
     public int recursiveSum(int n) {
-        // code here
-        int sum=0;
-        for(int i=1;i<=n;i++){
-            sum=sum+i;
+        if(n<=0){
+            return 0;
         }
-        return sum;
+        return n+recursiveSum(n-1);
     }
 }
 ```
