@@ -25,13 +25,15 @@ Explanation: 2 raised to power 9 is 512.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-10T09:30:25.141Z  
+**Submitted:** 2026-12-10T09:40:45.501Z  
 
 ```java
 class Solution {
     public int recursivePower(int n, int p) {
-        // code here
-        return (int)Math.pow(n,p);
+        if(p==0){
+            return 1;
+        }
+        return n*recursivePower(n,p-1);
     }
 }
 
