@@ -28,13 +28,12 @@ Explanation: We have to print numbers from 1 to 10.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T04:33:10.703Z  
+**Submitted:** 2026-12-11T12:51:07.070Z  
 
 ```java
 class Solution {
     public void printTillN(int n) {
-        // code here
-        if(n<=0){
+        if(n==0){
             return;
         }
         printTillN(n-1);
