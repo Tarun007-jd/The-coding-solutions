@@ -50,7 +50,7 @@ Explanation: Total 0 steps will be taken.
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-11T08:22:05.831Z  
+**Submitted:** 2026-12-11T10:01:11.866Z  
 
 ```java
 class Solution {
