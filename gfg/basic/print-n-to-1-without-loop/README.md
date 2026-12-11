@@ -25,19 +25,17 @@ Explanation: The numbers from 3 to 1 are printed in decreasing order
 **Language:** Java  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T08:17:25.853Z  
+**Submitted:** 2026-12-11T12:56:06.705Z  
 
 ```java
 class Solution {
     public void printNos(int n) {
-        // code here
-        if(n==0){
-            return;
-        }
-        System.out.print(n+" ");
-        printNos(n-1);
+     if(n==0){
+         return ;
+     }   
+     System.out.print(n+" ");
+     printNos(n-1);
     }
-    
 }
 ```
 
