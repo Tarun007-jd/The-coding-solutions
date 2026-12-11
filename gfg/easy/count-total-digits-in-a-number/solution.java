@@ -1,14 +1,8 @@
 class Solution {
     public int countDigits(int n) {
-        // Code here
-        int c=0;
-        if(n==0){
-        return 1;}
-        
-        while(n>0){
-            c++;
-            n/=10;
+        if(n<10){
+            return 1;
         }
-        return c;
+        return 1+countDigits(n/10);
     }
 }
