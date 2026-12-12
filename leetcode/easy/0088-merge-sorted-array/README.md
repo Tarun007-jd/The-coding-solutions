@@ -62,9 +62,9 @@ Note that because m = 0, there are no elements in nums1. The 0 is only there to 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 22.48%)  
-**Memory:** 43.1 MB (beats 86.96%)  
-**Submitted:** 2026-12-11T09:27:56.252Z  
+**Runtime:** 2 ms (beats 20.25%)  
+**Memory:** 43.4 MB (beats 29.91%)  
+**Submitted:** 2026-12-12T15:34:57.730Z  
 
 ```java
 class Solution {
