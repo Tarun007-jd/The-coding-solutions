@@ -47,14 +47,17 @@ Output: "holasss"
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms  
-**Memory:** 41.8 MB  
-**Submitted:** 2026-12-15T15:58:28.887Z  
+**Runtime:** 5 ms (beats 19.95%)  
+**Memory:** 45.7 MB (beats 12.02%)  
+**Submitted:** 2026-12-15T15:58:34.921Z  
 
 ```java
 class Solution {
     public String generateTheString(int n) {
         String ans="";
+        if(n==1){
+            return "a";
+        }
         if(n%2==0){
         for(int i=0;i<n-1;i++){
             ans+="a";
