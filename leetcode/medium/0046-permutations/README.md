@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an array `nums` of distinct integers, return all the possible permutations. You can return the answer in  **any order**.
+Given an array `nums` of distinct integers, return all the possible permutations. You can return the answer in **any order**.
 
  
 
@@ -38,16 +38,16 @@ Output: [[1]]
 
  **Constraints:** 
 
-- 1 <= nums.length <= 6
-- -10 <= nums[i] <= 10
-- All the integers of nums are unique.
+- `1 <= nums.length <= 6`
+- `-10 <= nums[i] <= 10`
+- All the integers of `nums` are **unique**.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 49.53%)  
-**Memory:** 44.8 MB (beats 78.53%)  
-**Submitted:** 2026-12-10T10:01:56.070Z  
+**Runtime:** 1 ms (beats 89.63%)  
+**Memory:** 44.7 MB (beats 85.95%)  
+**Submitted:** 2026-12-16T15:51:05.991Z  
 
 ```java
 import java.util.*;
