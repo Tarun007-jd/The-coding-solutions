@@ -40,15 +40,15 @@ Output: true
 
  **Constraints:** 
 
-- 1 <= ransomNote.length, magazine.length <= 105
-- ransomNote and magazine consist of lowercase English letters.
+- `1 <= ransomNote.length, magazine.length <= 105`
+- `ransomNote` and `magazine` consist of lowercase English letters.
 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 2 ms (beats 89.81%)  
-**Memory:** 45.7 MB (beats 81.32%)  
-**Submitted:** 2026-12-10T10:02:45.729Z  
+**Runtime:** 7 ms (beats 43.48%)  
+**Memory:** 46.1 MB (beats 48.57%)  
+**Submitted:** 2026-12-18T03:39:28.874Z  
 
 ```java
 class Solution {
