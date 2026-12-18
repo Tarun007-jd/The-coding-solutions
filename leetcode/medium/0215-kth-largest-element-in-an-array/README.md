@@ -40,9 +40,9 @@ Output: 4
 ## Solution
 
 **Language:** Java  
-**Runtime:** 71 ms (beats 44.31%)  
-**Memory:** 73.4 MB (beats 81.08%)  
-**Submitted:** 2026-12-18T08:35:17.268Z  
+**Runtime:** 70 ms (beats 56.44%)  
+**Memory:** 74 MB (beats 38.44%)  
+**Submitted:** 2026-12-18T09:33:25.800Z  
 
 ```java
 import java.util.PriorityQueue;
