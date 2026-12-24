@@ -50,9 +50,9 @@ Output: 1
 ## Solution
 
 **Language:** Java  
-**Runtime:** 628 ms (beats 19.90%)  
-**Memory:** 42.6 MB (beats 73.46%)  
-**Submitted:** 2026-12-15T15:43:40.238Z  
+**Runtime:** 558 ms (beats 26.96%)  
+**Memory:** 42.7 MB (beats 56.16%)  
+**Submitted:** 2026-12-24T07:36:01.108Z  
 
 ```java
 class Solution {
