@@ -4,9 +4,9 @@
 
 ## Problem
 
-Given an undirected graph consisting of  **V**  vertices numbered from 0 to V - 1, represented by an adjacency list  **adj[][]**, and an integer  **m**, check whether the graph can be colored using at most  **m different colors**  such that no two adjacent vertices have the same color.
+Given an undirected graph consisting of **V** vertices numbered from 0 to V - 1, represented by an adjacency list **adj[][]**, and an integer **m**, check whether the graph can be colored using at most **m different colors** such that no two adjacent vertices have the same color.
 
- **Note:**  The graph may be connected or disconnected.
+ **Note:** The graph may be connected or disconnected.
 
  **Examples:** 
 
@@ -20,9 +20,7 @@ Vertex 1: Color 2
 Vertex 2: Color 2
 Vertex 3: Color 3
 
-```
-
-```
+``` ```
 Input: adj[][] = [[1, 2], [0, 2], [0, 1]], m = 2
 Output: false
 Explanation: It is not possible to color the given graph using only 2 colors because vertices 0, 1, and 2 form a triangle.
@@ -31,9 +29,9 @@ Explanation: It is not possible to color the given graph using only 2 colors bec
 ## Solution
 
 **Language:** Java  
-**Runtime:** N/A  
+**Runtime:** 1.21 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-04T01:01:42.706Z  
+**Submitted:** 2026-12-27T04:05:34.796Z  
 
 ```java
 
