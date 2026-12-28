@@ -50,20 +50,20 @@ Java
 
 **Language:** Java  
 **Runtime:** 77 ms (beats 96.22%)  
-**Memory:** 41.9 MB (beats 53.20%)  
-**Submitted:** 2026-12-28T16:37:59.822Z  
+**Memory:** 41.9 MB (beats 40.12%)  
+**Submitted:** 2026-12-28T16:39:17.994Z  
 
 ```java
 class Solution {
     public boolean sumOfNumberAndReverse(int num) {
-        for (int i = num / 2; i <= num; i++) {
-            int temp = i;
-            int rev = 0;
-            while (temp > 0) {
-                rev = rev * 10 + (temp % 10);
-                temp /= 10;
+        for(int i=num/2;i<=num;i++) {
+            int temp=i;
+            int rev=0;
+            while(temp>0) {
+                rev=rev*10+(temp%10);
+                temp/=10;
             }
-            if (i + rev == num) {
+            if(i+rev==num) {
                 return true;
             }
         }
