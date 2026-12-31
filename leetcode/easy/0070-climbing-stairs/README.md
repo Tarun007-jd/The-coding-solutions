@@ -45,8 +45,8 @@ Explanation: There are three ways to climb to the top.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 41.6 MB (beats 33.73%)  
-**Submitted:** 2026-12-17T04:27:24.138Z  
+**Memory:** 41.4 MB (beats 83.27%)  
+**Submitted:** 2026-12-31T18:12:15.625Z  
 
 ```java
 class Solution {
